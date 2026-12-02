@@ -7,11 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.14.0] - 2026-12-03
+
 ### Added
 
 - Optional TokenSmith authentication and Casbin authorization for console endpoints.
 - Optional TokenSmith service tokens for outbound SMD requests using bootstrap or mTLS identity.
 - Authentication regression tests for the existing JWKS and OAuth2 providers, and TokenSmith integration coverage.
+
+### Security
+
+- Bump `go.opentelemetry.io/otel/trace` to v1.47.0 (#164).
+- Bump `github.com/go-jose/go-jose/v4` to v4.1.6 (#158).
+
+### Dependencies
+
+- Bump `github.com/golang-jwt/jwt/v5` to v5.4.0 (#166).
+- Bump `github.com/moby/moby/api` to v1.57.0 (#167).
+- Bump `golang.org/x/crypto` to v0.59.0 (#146, #162).
+- Bump `golang.org/x/sys` to v0.50.0 (#145, #161).
+- Bump `golang.org/x/oauth2` to v0.38.0 (#160).
+- Bump `github.com/go-chi/chi/v5` to v5.5.0 (#147, #149).
+- Bump `github.com/urfave/cli/v3` to v3.14.0 (#141, #143, #144).
+- Bump testcontainers-go monorepo to v0.45.0 (#159).
+- Development compose stack: update `postgres` image to 19 (#165) and `hashicorp/vault` to 2.2 (#150).
 
 ## [2.4.0] - 2025-02-13
 ### Dependencies
