@@ -49,7 +49,7 @@ dockers_v2:
       - "{{ .Major }}.{{ .Minor }}"
       - "latest"
     platforms:
-      - linux/amd64
+      - linux/amd64/v3
       # TODO: Add linux/arm64 when ARM base images and conman packages are available
     flags:
       - "--pull"
