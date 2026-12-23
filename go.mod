@@ -41,7 +41,7 @@ require (
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0
 	github.com/testcontainers/testcontainers-go/modules/vault v0.45.0
-	github.com/urfave/cli/v3 v3.16.1
+	github.com/urfave/cli/v3 v3.16.2
 	github.com/urfave/sflags v0.4.1
 	golang.org/x/crypto v0.62.0
 	golang.org/x/oauth2 v0.38.0
